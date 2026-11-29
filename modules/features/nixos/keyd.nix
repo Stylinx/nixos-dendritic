@@ -9,6 +9,7 @@
             main = {
               capslock = "overload(control, esc)";
               esc = "capslock";
+              insert = "esc";
             };
           };
         };
