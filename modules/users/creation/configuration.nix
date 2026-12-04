@@ -9,17 +9,6 @@
     users.users.creation = {
       isNormalUser = true;
       extraGroups = [ "networkmanager" "video" "render" "input" ];
-      packages = with pkgs; [
-        kdePackages.kdenlive
-        glaxnimate
-        ffmpeg-full
-        gimp
-        inkscape
-        tenacity
-        easyeffects
-        blender
-        glaxnimate
-      ];
     };
   };
   flake.homeModules.creationConfiguration = { pkgs, ... }: {
@@ -27,6 +16,18 @@
       self.homeModules.commonImports
       self.homeModules.emacsConfiguration
     ];
+    home.packages = with pkgs; [
+      kdePackages.kdenlive
+      glaxnimate
+      ffmpeg-full
+      gimp
+      inkscape
+      tenacity
+      easyeffects
+      blender
+      glaxnimate
+    ];
+
     programs.bash.enable = true;
     programs.starship.presets = [ "jetpack" ];
     home.stateVersion = "26.05";

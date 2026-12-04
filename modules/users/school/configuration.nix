@@ -6,15 +6,16 @@
     users.users.school = {
       isNormalUser = true;
       extraGroups = [ "networkmanager" ];
-      packages = with pkgs; [
-        rstudio
-      ];
+
     };
   };
   flake.homeModules.schoolConfiguration = { pkgs, ... }: {
     imports = [
       self.homeModules.commonImports
       self.homeModules.emacsConfiguration
+    ];
+    home.packages = with pkgs; [
+      rstudio
     ];
     programs.bash.enable = true;
     programs.starship.presets = [ "jetpack" ];

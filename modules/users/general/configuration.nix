@@ -10,6 +10,9 @@
       self.homeModules.commonImports
       self.homeModules.vesktop
     ];
+    home.packages = with pkgs; [
+      tradingview
+    ];
     programs.bash.enable = true;
     programs.starship.presets = [ "jetpack" ];
     home.stateVersion = "26.05";
