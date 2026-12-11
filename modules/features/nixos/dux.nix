@@ -1,10 +1,10 @@
 { self, inputs, ... }: {
-  flake.nixosModules.dms = { pkgs, ... }: {
-    programs.dms-shell = {
+  flake.nixosModules.dux = { pkgs, ... }: {
+    programs.dux-shell = {
       enable = true;
       systemd.enable = true;
     };
-    services.displayManager.dms-greeter = {
+    services.displayManager.dux-greeter = {
       enable = true;
       compositor.name = "niri";
       configHome = "/home/general";

@@ -1,6 +1,6 @@
 { self, inputs, ... }: {
   flake.nixosModules.niri = { pkgs, ... }: {
-    imports = [ self.nixosModules.dms ];
+    imports = [ self.nixosModules.dux ];
     environment.systemPackages = with pkgs; [
       xwayland-satellite
     ];

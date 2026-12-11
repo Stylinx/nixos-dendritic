@@ -19,6 +19,7 @@
       slurp
       wl-clipboard
       thunderbird
+      inputs.helium.packages.${pkgs.stdenv.hostPlatform.system}.default
     ];
   };
 }
