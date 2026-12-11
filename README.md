@@ -46,7 +46,7 @@ See [`modules/hosts`](./modules/hosts) for the details of each host.
 | | NixOS (Wayland) |
 |---|---|
 | **Window Manager** | [Niri](https://github.com/YaLTeR/niri) |
-| **Shell / Bar / Launcher** | [DankMaterialShell](https://github.com/AvengeMedia/DankMaterialShell) |
+| **Shell / Bar / Launcher** | [Dux Modular Shell](https://github.com/duxlabs-dev/dux-shell) |
 | **Terminal** | [Kitty](https://github.com/kovidgoyal/kitty) + [tmux](https://github.com/tmux/tmux) |
 | **Shell Prompt** | [Starship](https://github.com/starship/starship) |
 | **Color Scheme** | [Stylix](https://github.com/nix-community/stylix) (OneDark) |
