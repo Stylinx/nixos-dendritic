@@ -15,6 +15,7 @@
     imports = [
       self.homeModules.commonImports
       self.homeModules.emacsConfiguration
+      self.homeModules.vesktop
     ];
     home.packages = with pkgs; [
       kdePackages.kdenlive
